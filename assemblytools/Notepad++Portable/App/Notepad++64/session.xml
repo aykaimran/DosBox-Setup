@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<NotepadPlus>
+    <Session activeView="0">
+        <mainView activeIndex="2">
+            <File firstVisibleLine="0" xOffset="0" scrollWidth="1480" startPos="86" endPos="86" selMode="0" offset="0" wrapCount="1" lang="HTML" encoding="-1" userReadOnly="no" filename="C:\Assembly Programming Tools\webfile.html" backupFilePath="C:\Assembly Programming Tools\assemblytools\Notepad++Portable\Data\Config\backup\webfile.html@2025-01-06_085848" originalFileLastModifTimestamp="1805821567" originalFileLastModifTimestampHigh="31154067" tabColourId="-1" mapFirstVisibleDisplayLine="-1" mapFirstVisibleDocLine="-1" mapLastVisibleDocLine="-1" mapNbLine="-1" mapHigherPos="-1" mapWidth="-1" mapHeight="-1" mapKByteInDoc="512" mapWrapIndentMode="-1" mapIsWrap="no" />
+            <File firstVisibleLine="0" xOffset="0" scrollWidth="600" startPos="63" endPos="40" selMode="0" offset="0" wrapCount="1" lang="None (Normal Text)" encoding="-1" userReadOnly="no" filename="C:\Assembly Programming Tools\tags.txt" backupFilePath="C:\Assembly Programming Tools\assemblytools\Notepad++Portable\Data\Config\backup\tags.txt@2025-01-06_094158" originalFileLastModifTimestamp="1229412582" originalFileLastModifTimestampHigh="31154165" tabColourId="-1" mapFirstVisibleDisplayLine="-1" mapFirstVisibleDocLine="-1" mapLastVisibleDocLine="-1" mapNbLine="-1" mapHigherPos="-1" mapWidth="-1" mapHeight="-1" mapKByteInDoc="512" mapWrapIndentMode="-1" mapIsWrap="no" />
+            <File firstVisibleLine="0" xOffset="0" scrollWidth="325" startPos="76" endPos="76" selMode="0" offset="0" wrapCount="1" lang="Assembly" encoding="-1" userReadOnly="no" filename="C:\Assembly Programming Tools\myCode1.asm" backupFilePath="" originalFileLastModifTimestamp="1946322580" originalFileLastModifTimestampHigh="31200913" tabColourId="-1" mapFirstVisibleDisplayLine="-1" mapFirstVisibleDocLine="-1" mapLastVisibleDocLine="-1" mapNbLine="-1" mapHigherPos="-1" mapWidth="-1" mapHeight="-1" mapKByteInDoc="512" mapWrapIndentMode="-1" mapIsWrap="no" />
+        </mainView>
+        <subView activeIndex="0" />
+    </Session>
+</NotepadPlus>
